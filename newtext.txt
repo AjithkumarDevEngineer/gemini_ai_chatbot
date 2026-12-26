@@ -1,0 +1,3 @@
+DATABASE_URL=postgresql+psycopg2://postgres:password@localhost:5432/business_db
+GEMINI_API_KEY=AQ.Ab8RN6Jr7dkzDT1Sut6aJxjECEPgnZ8iXDggeZtxWAlcCWVTGw
+GEMINI_MODEL=gemini-3.5-flash-lite
