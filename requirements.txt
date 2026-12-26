@@ -1,0 +1,27 @@
+# Google gemini
+google-genai
+
+# FastAPI backend
+fastapi
+
+# ASGI server
+uvicorn[standard]
+
+# OpenAI LLM integration
+openai
+
+# Database ORM
+sqlalchemy
+
+# PostgreSQL driver
+psycopg2-binary
+
+# Environment configuration
+pydantic-settings
+
+# Data validation
+pydantic
+
+python-dotenv
+
+dotenv
